@@ -434,14 +434,11 @@ a:focus-visible{outline:2px solid var(--bm-brick);outline-offset:3px;border-radi
 .mediasec h2{margin:0 0 8px}
 .mediasec .body>p{margin:0 0 20px}
 .medialist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}
-.medialist li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;align-items:center;padding:18px 0;border-top:1px solid var(--bm-line)}
-.medialist .mlogo{color:var(--bm-ink);opacity:.72}
-.medialist .mlogo svg{display:block;width:auto;height:18px;max-width:130px}
-.medialist .mlogo svg[aria-label="ABC"]{height:28px}
-.medialist .mname{font:500 17px/1.2 var(--bm-body);letter-spacing:-.01em}
+.medialist li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:center;padding:18px 0;border-top:1px solid var(--bm-line)}
+.medialist .mtile{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:16px;object-fit:cover;box-shadow:0 0 0 1px var(--bm-line)}
+.medialist .mtext{background:var(--bm-white);font:500 13px/1 var(--bm-body);color:var(--bm-ink);letter-spacing:-.01em}
 .medialist strong{font-weight:500}
 @media (max-width:860px){.medialist{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.medialist li{grid-template-columns:minmax(0,1fr);gap:8px}}
 </style>
 </head>
 <body>
