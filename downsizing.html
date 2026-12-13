@@ -445,10 +445,15 @@ a:focus-visible{outline:2px solid var(--bm-brick);outline-offset:3px;border-radi
 .jonote figcaption{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:15px;color:var(--bm-soft)}
 .jonote-sig{font-family:"Mrs Saint Delafield",cursive;font-size:48px;line-height:1;color:var(--bm-ink)}
 
-.medialogos{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(24px,4vw,48px);margin:0 0 28px;color:var(--bm-ink);opacity:.72}
-.medialogos svg{display:block;height:24px;width:auto}
-.medialogos .ml-afr svg{height:20px}
-.medialogos .ml-abc svg{height:30px}
+.medialist{list-style:none;margin:0;padding:0}
+.medialist li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--bm-line)}
+.medialist li:last-child{border-bottom:0}
+.medialist .mlogo{color:var(--bm-ink);opacity:.72}
+.medialist .mlogo svg{display:block;width:auto;height:18px;max-width:150px}
+.medialist .mlogo svg[aria-label="ABC"]{height:28px}
+.medialist .mname{font:500 17px/1.2 var(--bm-body);letter-spacing:-.01em}
+.medialist strong{font-weight:500}
+@media (max-width:600px){.medialist li{grid-template-columns:minmax(0,1fr);gap:8px}}
 </style>
 </head>
 <body>
